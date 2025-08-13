@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glass Login</title>
+<style>
+body {
+  background: url('https://picsum.photos/1600/900') no-repeat center/cover;
+  font-family: Arial, sans-serif;
+  display: flex; justify-content: center; align-items: center;
+  height: 100vh; margin: 0;
+}
+.login-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(0,0,0,0.3);
+  width: 320px;
+  color: #fff;
+}
+.login-card h2 { margin-bottom: 10px; }
+input, button {
+  width: 100%; padding: 10px; margin: 8px 0;
+  border: none; border-radius: 5px; font-size: 14px;
+}
+input { background: rgba(255,255,255,0.2); color: white; }
+button {
+  background: linear-gradient(45deg, #ff7b00, #ff007b);
+  color: white; cursor: pointer; font-weight: bold;
+}
+.social-btn {
+  background: rgba(255,255,255,0.2);
+}
+</style>
+</head>
+<body>
+<div class="login-card">
+  <h2>🔐 Login</h2>
+  <input type="text" placeholder="Username">
+  <input type="tel" placeholder="Phone Number">
+  <input type="text" placeholder="Enter OTP" style="display:none" id="otpBox">
+  <button onclick="document.getElementById('otpBox').style.display='block'">Send OTP</button>
+  <button>Login</button>
+  <button class="social-btn">Login with Google</button>
+  <button class="social-btn">Login with Facebook</button>
+</div>
+</body>
+</html>
